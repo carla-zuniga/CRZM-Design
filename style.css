@@ -267,7 +267,7 @@ section { padding: clamp(48px, 7vw, 96px) 0; }
 }
 .activate {
   position: absolute; inset: 0; border: 0; cursor: pointer;
-  background: rgba(20,20,20,0); display: grid; place-items: center;
+  background: rgba(20,20,20,0); display: grid; place-items: end center; padding-bottom: 28px;
   transition: background .3s ease; font-family: var(--sans);
 }
 .activate span {
