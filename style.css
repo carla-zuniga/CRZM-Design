@@ -229,7 +229,7 @@ section { padding: clamp(48px, 7vw, 96px) 0; }
 .gallery .wide { grid-column: 1 / -1; }
 .gallery .wide .thumb { aspect-ratio: 16 / 9; }
 
-.next-project { border-top: 1px solid var(--ink); padding: 48px 0 24px; }
+.next-project { border-top: 1px solid var(--ink); padding: 48px 0 72px; }
 .next-project a { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; flex-wrap: wrap; }
 .next-project span { font-size: 14px; color: var(--muted); }
 .next-project strong {
@@ -1007,3 +1007,49 @@ html { background: var(--bg); }
 .browser { box-shadow: 0 30px 80px rgba(0,0,0,.55); }
 .hero-sub, .hero p { color: var(--muted); }
 .lp-rate .bad { background:rgba(224,88,58,.18); box-shadow:inset 0 0 0 1px var(--accent); color:var(--ink); }
+
+/* ---------- Ferona: vitrina con composición (como la portada) ---------- */
+.ferona-panel {
+  position: relative; border-radius: 20px;
+  background: linear-gradient(135deg, #F8E8E7 0%, #EFCDD1 55%, #E8BFC6 100%);
+  padding: 5% 4% 25% 15%;
+}
+.ferona-panel .browser { border-radius: 16px; border: 0; box-shadow: 0 40px 90px -25px rgba(90,30,45,.45); }
+.ferona-panel .browser-bar { background: #F6F1EE; border-bottom-color: rgba(0,0,0,.06); }
+.ferona-panel .url { background: #fff; color: #6b6468; }
+.fp-card {
+  position: absolute; background: #fff; border-radius: 16px; text-align: center;
+  padding: clamp(8px,1.6vw,22px) clamp(8px,1.6vw,22px) clamp(8px,1.4vw,20px); width: 21%; box-shadow: 0 30px 60px -20px rgba(90,30,45,.4);
+  color: #2A2B2F; font-family: "Poppins", var(--sans), sans-serif; pointer-events: none;
+}
+.fp-card--a { left: 3%; bottom: 7%; }
+.fp-card--b { left: 26%; bottom: 3%; }
+.fp-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; display: block; }
+.fp-card h4 { font-size: clamp(11px, 1.35vw, 19px); font-weight: 600; margin: clamp(6px,1vw,14px) 0 4px; line-height:1.25; }
+.fp-card p { font-size: clamp(8px, .95vw, 13px); color: #6b6468; line-height: 1.4; margin: 0 0 clamp(6px,1vw,14px); }
+.fp-card span { display: inline-block; background: #FF6584; color: #fff; font-size: clamp(8px, .95vw, 13px); padding: .45em 1.3em; border-radius: 5px; }
+.fp-palette { position: absolute; right: 4%; bottom: 6%; display: flex; align-items: center; gap: 12px; }
+.fp-palette b { font: 500 12px/1 var(--mono, monospace); letter-spacing: .3em; text-transform: uppercase; color: #3a3a3d; margin-right: 6px; }
+.fp-palette i { width: 30px; height: 30px; border-radius: 50%; display: block; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+@media (max-width: 720px) {
+  .ferona-panel { padding: 16px 12px 200px 12px; border-radius: 14px; }
+  .fp-card { width: 38%; padding: 7px 7px 8px; }
+  .fp-card p, .fp-card span { display: none; }
+  .fp-card h4 { margin: 6px 0 2px; font-size: 11px; }
+  .fp-card--a { left: 5%; bottom: 18px; }
+  .fp-card--b { left: 47%; bottom: 8px; }
+  .fp-palette { right: 6%; bottom: auto; top: auto; display: none; }
+}
+
+/* Ferona en celular: composición fija + botón al sitio (la vitrina interactiva queda para pantallas grandes) */
+.fp-static { display: none; }
+@media (max-width: 720px) {
+  .ferona-panel, .showcase-tools { display: none; }
+  .fp-static { display: block; }
+  .fp-static img { width: 100%; height: auto; display: block; border-radius: 14px; }
+  .fp-static-btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    margin-top: 14px; padding: 16px 20px; border-radius: 999px;
+    background: var(--ink); color: var(--bg); font-weight: 500; font-size: 16px;
+  }
+}

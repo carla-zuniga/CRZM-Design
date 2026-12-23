@@ -5,28 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ferona — Carla Zúñiga</title>
   <meta name="description" content="Caso de estudio: identidad y sitio web para Ferona, marca de moda femenina.">
+  <meta name="theme-color" content="#0F0F11">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="Ferona — Identidad y sitio web | Carla Zúñiga">
+  <meta property="og:description" content="Identidad visual y tienda en línea de moda femenina hecha a mano, con carrito y pago simulado.">
+  <meta property="og:url" content="https://carla-zuniga.github.io/CRZM-Design/proyecto-ferona.html">
+  <meta property="og:image" content="https://carla-zuniga.github.io/CRZM-Design/cover-ferona.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ferona — Identidad y sitio web | Carla Zúñiga">
+  <meta name="twitter:description" content="Identidad visual y tienda en línea de moda femenina hecha a mano, con carrito y pago simulado.">
+  <meta name="twitter:image" content="https://carla-zuniga.github.io/CRZM-Design/cover-ferona.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F0F11'/%3E%3Ctext x='11' y='44' font-family='Arial' font-weight='700' font-size='34' fill='%23F2EFEA'%3EC%3C/text%3E%3Ccircle cx='47' cy='41' r='5' fill='%23E0583A'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <script src="analytics.js"></script>
 </head>
 <body>
 
-  <!--
-  ═══════════════════════════════════════════════════════════
-  PLANTILLA DE PROYECTO
-  Para añadir un proyecto nuevo:
-   1. Duplica este archivo → proyecto-nombre.html
-   2. Cambia título, datos (rol, año, etc.) y textos
-   3. Cambia las imágenes (src) y los textos alt
-   4. En index.html copia un bloque <a class="project">
-      y apunta su href a tu nuevo archivo
-   5. Actualiza el enlace "Siguiente proyecto" al final
-  Cada proyecto cuenta: reto → solución → identidad → resultado
-  ═══════════════════════════════════════════════════════════
-  -->
-
   <header class="nav">
     <div class="wrap">
-      <a href="index.html" class="brand">Carla Zúñiga<span>.</span></a>
+      <a href="index.html" class="brand">CRZM<span>.</span></a>
       <nav id="menu">
         <ul>
           <li><a href="index.html#trabajos">Trabajos</a></li>
@@ -46,7 +44,7 @@
         <a href="index.html#trabajos" class="back">← Todos los trabajos</a>
         <h1>Ferona</h1>
         <p class="case-intro">
-          Identidad visual y sitio web para una tienda en línea de moda femenina que celebra la autenticidad y la elegancia cotidiana, construido por completo en HTML y CSS.
+          Identidad visual y sitio web para una tienda en línea de moda femenina que celebra la autenticidad y la elegancia cotidiana, construido a mano en HTML, CSS y JavaScript, con una tienda de demostración.
         </p>
         <dl class="case-facts">
           <div><dt>Rol</dt><dd>Diseño de marca y web</dd></div>
@@ -60,17 +58,32 @@
     <!-- VITRINA INTERACTIVA: el sitio real, funcionando dentro del portafolio -->
     <section class="showcase">
       <div class="wrap">
+        <a class="fp-static" href="ferona-sitio.html" target="_blank" rel="noopener">
+          <img src="cover-ferona.jpg" alt="Sitio web de Ferona: portada y tarjetas de producto">
+          <span class="fp-static-btn">Explorar el sitio de Ferona <i aria-hidden="true">↗</i></span>
+        </a>
+        <div class="ferona-panel">
         <div class="stage" id="stage">
           <div class="browser" id="browser">
             <div class="browser-bar">
               <div class="dots"><i></i><i></i><i></i></div>
-              <div class="url">ferona.cl</div>
+              <div class="url">ferona · proyecto demo</div>
             </div>
             <div class="browser-body" id="browserBody">
               <iframe id="siteFrame" src="ferona-sitio.html" title="Sitio web de Ferona" loading="lazy"></iframe>
               <button class="activate" id="activate" type="button"><span>Explorar el sitio</span></button>
             </div>
           </div>
+        </div>
+        <div class="fp-card fp-card--a" aria-hidden="true">
+          <img src="ferona-vestido.jpg" alt="" loading="lazy">
+          <h4>Vestido Aurora</h4><p>Elegancia fluida y diseño versátil para cualquier ocasión.</p><span>Ver más</span>
+        </div>
+        <div class="fp-card fp-card--b" aria-hidden="true">
+          <img src="ferona-chaqueta.jpg" alt="" loading="lazy">
+          <h4>Chaqueta Iris</h4><p>Un toque moderno que eleva cualquier outfit.</p><span>Ver más</span>
+        </div>
+        <div class="fp-palette" aria-label="Paleta de Ferona"><b>Paleta</b><i style="background:#FF6584"></i><i style="background:#2A2B2F"></i><i style="background:#fff"></i></div>
         </div>
 
         <div class="showcase-tools">
@@ -107,7 +120,7 @@
         <div><span class="kicker">01</span><h2>El reto</h2></div>
         <div>
           <p>Ferona necesitaba una presencia que transmitiera elegancia natural y cercanía, y que se alejara de las tendencias pasajeras.</p>
-          <p>El objetivo era diseñar una tienda en línea atractiva y funcional que representara la identidad de la marca y comunicara con claridad su propuesta de valor. Además me propuse construirla solo con HTML y CSS, sin frameworks ni JavaScript, para controlar cada decisión visual.</p>
+          <p>El objetivo era diseñar una tienda en línea atractiva y funcional que representara la identidad de la marca y comunicara con claridad su propuesta de valor. Además me propuse construirla a mano, sin frameworks, para controlar cada decisión visual. La primera versión usó solo HTML y CSS; después sumé JavaScript para la tienda de demostración.</p>
         </div>
       </div>
     </section>
@@ -152,7 +165,7 @@
       <div class="wrap case-grid">
         <div><span class="kicker">04</span><h2>Resultado</h2></div>
         <div>
-          <p>Un sitio de una página con identidad coherente, hecho íntegramente en HTML y CSS. Fue un proyecto de aprendizaje, así que no tiene métricas de uso.</p><p><b>Lo más difícil:</b> un carrusel sin JavaScript (probé con checked y label, y no lo logré), ajustar el logo SVG dentro del header y dejar el footer bien distribuido en columnas.</p><p><b>Lo más fluido:</b> la estructura semántica en HTML y los estilos de textos e imágenes.</p><p><b>Siguiente paso:</b> retomar el carrusel con CSS (scroll-snap) y agregar una versión móvil con media queries.</p>
+          <p>Un sitio de una página con identidad coherente, hecho a mano y sin frameworks: la primera versión solo con HTML y CSS, y la tienda con JavaScript. Fue un proyecto de aprendizaje, así que no tiene métricas de uso.</p><p><b>Lo más difícil:</b> un carrusel sin JavaScript (probé con checked y label, y no lo logré), ajustar el logo SVG dentro del header y dejar el footer bien distribuido en columnas.</p><p><b>Lo más fluido:</b> la estructura semántica en HTML y los estilos de textos e imágenes.</p><p><b>Siguiente paso, ya resuelto:</b> agregué una versión móvil con menú hamburguesa y una tienda de demostración. Al tocar «Ver más» se abre el detalle de la prenda con talla, descripción y precio; se agrega al carrito y se completa un pago simulado con tarjeta de prueba. No se cobra nada ni se guardan datos. Pruébalo en el mockup de arriba o en el sitio completo.</p>
           <a href="ferona-sitio.html" class="link-arrow">Ver el sitio de Ferona</a>
         </div>
       </div>
@@ -169,13 +182,6 @@
       </div>
     </section>
   </main>
-
-  <footer class="footer">
-    <div class="wrap">
-      <span>© 2026 Carla Zúñiga</span>
-      <a href="mailto:carla.zunim@gmail.com">carla.zunim@gmail.com</a>
-    </div>
-  </footer>
 
   <script>
     (function () {

@@ -1,21 +1,95 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Ferona</title><link rel="stylesheet" href="ferona-style.css"></head>
 <body>
+<script>try{if(window.self!==window.top)document.documentElement.classList.add("in-frame")}catch(e){document.documentElement.classList.add("in-frame")}</script>
+<a class="back-port" href="index.html"><i>←</i> Volver al portafolio</a>
 <header class="header"><div class="menu container"><a href="#" class="logo">FERONA</a>
-<nav class="navbar"><ul><li><a href="#">Inicio</a></li><li><a href="#">Servicios</a></li><li><a href="#">Productos</a></li><li><a href="#">Contacto</a></li></ul></nav></div>
+<button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="fnav"><span></span><span></span><span></span></button>
+<nav class="navbar" id="fnav"><ul><li><a href="#">Inicio</a></li><li><a href="#">Servicios</a></li><li><a href="#productos">Productos</a></li><li><a href="#">Contacto</a></li></ul></nav>
+<button class="cart-btn" type="button" aria-label="Abrir carrito"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h2.6l2.1 11.2a1.6 1.6 0 0 0 1.6 1.3h8.4a1.6 1.6 0 0 0 1.6-1.2l1.6-7.1H6"/><circle cx="9.5" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg><span class="cart-count" hidden>0</span></button></div>
 <div class="header-content container"><div class="header-txt"><h1>Tú estilo, Ferona</h1>
 <p>En Ferona, creemos que vestirse es una forma de expresión personal. Por eso, cada una de nuestras piezas está diseñada para resaltar lo mejor de ti: tu esencia, tu estilo y tu forma única de habitar el mundo.</p>
 <a href="#" class="btn-1">Tendencias</a></div></div></header>
 <section class="highlight-section container"><div class="highlight-text"><h2>Descubre la Esencia de Ferona</h2>
 <p>En Ferona, la moda femenina va más allá de las tendencias. Celebramos tu autenticidad con diseños pensados para acompañarte cada día, realzando tu estilo con elegancia natural y detalles únicos.</p><a href="#" class="btn-2">Ver colección</a></div>
 <div class="highlight-img"><img src="ferona-esencia.jpg" alt="Moda femenina elegante"></div></section>
-<section class="featured container"><h2>Artículos Destacados</h2><div class="featured-items">
-<div class="item-card"><img src="ferona-vestido.jpg" alt="Vestido Ferona"><h3>Vestido Aurora</h3><p>Elegancia fluida y diseño versátil para cualquier ocasión.</p><a href="#" class="btn-3">Ver más</a></div>
-<div class="item-card"><img src="ferona-urbano.jpg" alt="Blusa Ferona"><h3>Blusa Siena</h3><p>Confort y estilo en una prenda ideal para el día a día.</p><a href="#" class="btn-3">Ver más</a></div>
-<div class="item-card"><img src="ferona-chaqueta.jpg" alt="Chaqueta Ferona"><h3>Chaqueta Iris</h3><p>Un toque moderno que eleva cualquier outfit.</p><a href="#" class="btn-3">Ver más</a></div></div></section>
+<section class="featured container" id="productos"><h2>Artículos Destacados</h2><div class="featured-items">
+<div class="item-card" data-product="aurora" tabindex="0"><img src="ferona-vestido.jpg" alt="Vestido Ferona"><h3>Vestido Aurora</h3><p>Elegancia fluida y diseño versátil para cualquier ocasión.</p><button type="button" class="btn-3" data-product="aurora">Ver más</button></div>
+<div class="item-card" data-product="siena" tabindex="0"><img src="ferona-urbano.jpg" alt="Blusa Ferona"><h3>Blusa Siena</h3><p>Confort y estilo en una prenda ideal para el día a día.</p><button type="button" class="btn-3" data-product="siena">Ver más</button></div>
+<div class="item-card" data-product="iris" tabindex="0"><img src="ferona-chaqueta.jpg" alt="Chaqueta Ferona"><h3>Chaqueta Iris</h3><p>Un toque moderno que eleva cualquier outfit.</p><button type="button" class="btn-3" data-product="iris">Ver más</button></div></div></section>
 <footer class="footer"><div class="footer-container">
 <div class="footer-column"><h4>Empresa</h4><ul><li><a href="#">Nosotros</a></li><li><a href="#">Servicios</a></li><li><a href="#">Política de privacidad</a></li></ul></div>
 <div class="footer-column"><h4>Ayuda</h4><ul><li><a href="#">Preguntas frecuentes</a></li><li><a href="#">Compras online</a></li><li><a href="#">Envíos</a></li></ul></div>
 <div class="footer-column"><h4>Sucursales</h4><ul><li><a href="#">Horarios de atención</a></li><li><a href="#">Ubicación</a></li><li><a href="#">Contacto</a></li></ul></div>
-<div class="footer-column"><h4>Síguenos</h4><div class="social-links"><a href="#">f</a><a href="#">ig</a><a href="#">x</a></div></div></div></footer>
+<div class="footer-column"><h4>Síguenos</h4><div class="social-links"><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.3-.2-2.4-.2-2.5 0-4.1 1.5-4.1 4.2v2.7H7.6v3.3h2.8V22h3.1z"/></svg></a><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a><a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.3 1.6 3.8 3.9 4v3.1c-1.4.1-2.7-.3-3.9-1.1v5.6c0 3.6-2.6 6-5.7 6-3.4 0-5.8-2.9-5.4-6.1.4-3.1 3.2-5.2 6.4-4.7v3.2c-1.8-.5-3.4.6-3.3 2.2.1 1.4 1.3 2.1 2.4 1.9 1.1-.2 1.8-1.1 1.8-2.4V3h3.8z"/></svg></a><a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.2 2.5c-5 0-7.6 3.4-7.6 6.6 0 1.9.7 3.5 2.3 4.1.3.1.5 0 .6-.3l.2-.9c.1-.3 0-.4-.2-.7-.5-.6-.8-1.3-.8-2.4 0-3 2.3-5.2 5.6-5.2 2.9 0 4.5 1.8 4.5 4.1 0 3.1-1.4 5.7-3.4 5.7-1.1 0-1.9-.9-1.7-2 .3-1.3.9-2.7.9-3.6 0-.8-.4-1.5-1.3-1.5-1 0-1.9 1.1-1.9 2.5 0 .9.3 1.5.3 1.5l-1.2 5.1c-.3 1.5-.1 3.3 0 3.5 0 .1.2.1.2 0 .1-.2 1.4-1.7 1.9-3.3l.7-2.7c.4.7 1.4 1.3 2.5 1.3 3.2 0 5.4-2.9 5.4-6.8 0-2.9-2.5-5.7-6.1-5.7z"/></svg></a><a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3L10 15z"/></svg></a></div></div></div></footer>
+<script>(function(){var m=document.querySelector(".menu"),b=document.querySelector(".nav-toggle");if(!b)return;b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Cerrar menú":"Abrir menú")});document.querySelectorAll(".navbar a").forEach(function(a){a.addEventListener("click",function(){m.classList.remove("open");b.setAttribute("aria-expanded","false")})})})();</script>
+
+<div class="shop-overlay" id="shopOverlay" hidden></div>
+<aside class="shop-panel" id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmName" hidden></aside>
+<aside class="shop-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Carrito de compra" hidden></aside>
+<div class="shop-panel shop-checkout" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Pago" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script>
+(function(){
+var PRODUCTS={
+ aurora:{name:"Vestido Aurora",price:59990,img:"ferona-vestido.jpg",tag:"Vestidos",desc:"Elegancia fluida y diseño versátil para cualquier ocasión. Corte midi con caída suave, pensado para acompañarte del día a la noche.",details:["Corte midi con caída fluida","Tela ligera y cómoda","Cierre invisible en la espalda"],sizes:["XS","S","M","L","XL"]},
+ siena:{name:"Blusa Siena",price:34990,img:"ferona-urbano.jpg",tag:"Blusas",desc:"Confort y estilo en una prenda ideal para el día a día. Una pieza simple que combina con todo tu clóset.",details:["Calce relajado","Tela suave y respirable","Fácil de combinar"],sizes:["XS","S","M","L","XL"]},
+ iris:{name:"Chaqueta Iris",price:79990,img:"ferona-chaqueta.jpg",tag:"Chaquetas",desc:"Un toque moderno que eleva cualquier outfit. Estructura limpia y detalles pensados para destacar.",details:["Estructura limpia","Forro interior suave","Bolsillos laterales"],sizes:["XS","S","M","L","XL"]}
+};
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var money=function(n){return "$"+n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,".")};
+var cart=[];try{cart=JSON.parse(localStorage.getItem("ferona-cart")||"[]")}catch(e){}
+function save(){try{localStorage.setItem("ferona-cart",JSON.stringify(cart))}catch(e){}}
+var ov=$("#shopOverlay"),pm=$("#productModal"),cd=$("#cartDrawer"),co=$("#checkoutModal"),toast=$("#toast"),lastFocus=null;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function count(){return cart.reduce(function(a,i){return a+i.qty},0)}
+function total(){return cart.reduce(function(a,i){return a+i.qty*PRODUCTS[i.id].price},0)}
+function badge(){var b=$(".cart-count"),n=count();b.textContent=n;b.hidden=!n}
+function openOnly(el){[pm,cd,co].forEach(function(x){x.hidden=x!==el});ov.hidden=false;document.body.classList.add("shop-open");setTimeout(function(){var f=$("button,input,a",el);f&&f.focus()},30)}
+function closeAll(){[pm,cd,co].forEach(function(x){x.hidden=true});ov.hidden=true;document.body.classList.remove("shop-open");lastFocus&&lastFocus.focus&&lastFocus.focus()}
+function say(t){toast.textContent=t;toast.hidden=false;clearTimeout(say.t);say.t=setTimeout(function(){toast.hidden=true},2400)}
+function product(id){var p=PRODUCTS[id];if(!p)return;var size=null,qty=1;
+ pm.innerHTML='<button class="shop-close" type="button" aria-label="Cerrar">×</button><div class="pm-grid"><div class="pm-img"><img src="'+p.img+'" alt="'+esc(p.name)+'"></div><div class="pm-info"><span class="pm-tag">'+p.tag+'</span><h2 id="pmName">'+esc(p.name)+'</h2><p class="pm-price">'+money(p.price)+'</p><p class="pm-desc">'+esc(p.desc)+'</p><ul class="pm-list">'+p.details.map(function(d){return "<li>"+esc(d)+"</li>"}).join("")+'</ul><div class="pm-label">Talla</div><div class="pm-sizes" role="radiogroup" aria-label="Talla">'+p.sizes.map(function(s){return '<button type="button" class="size" role="radio" aria-checked="false" data-size="'+s+'">'+s+'</button>'}).join("")+'</div><p class="pm-error" hidden>Elige una talla para continuar.</p><div class="pm-label">Cantidad</div><div class="qty"><button type="button" data-q="-1" aria-label="Menos">−</button><span>1</span><button type="button" data-q="1" aria-label="Más">+</button></div><button type="button" class="btn-2 pm-add">Agregar al carrito</button><p class="pm-note">Envío gratis sobre $80.000 · Cambios dentro de 30 días</p></div></div>';
+ lastFocus=document.activeElement;openOnly(pm);
+ $$(".size",pm).forEach(function(b){b.onclick=function(){size=b.dataset.size;$$(".size",pm).forEach(function(x){x.classList.toggle("on",x===b);x.setAttribute("aria-checked",x===b)});$(".pm-error",pm).hidden=true}});
+ $$(".qty button",pm).forEach(function(b){b.onclick=function(){qty=Math.max(1,Math.min(9,qty+ +b.dataset.q));$(".qty span",pm).textContent=qty}});
+ $(".pm-add",pm).onclick=function(){if(!size){$(".pm-error",pm).hidden=false;return}
+  var f=cart.filter(function(i){return i.id===id&&i.size===size})[0];if(f)f.qty=Math.min(9,f.qty+qty);else cart.push({id:id,size:size,qty:qty});
+  save();badge();renderCart();openOnly(cd)};
+}
+function renderCart(){
+ var rows=cart.length?cart.map(function(i,ix){var p=PRODUCTS[i.id];return '<li class="ci"><img src="'+p.img+'" alt=""><div><strong>'+esc(p.name)+'</strong><em class="ci-size">Talla '+i.size+'</em><div class="qty sm"><button type="button" data-ix="'+ix+'" data-d="-1" aria-label="Menos">−</button><span>'+i.qty+'</span><button type="button" data-ix="'+ix+'" data-d="1" aria-label="Más">+</button></div></div><div class="ci-r"><b>'+money(p.price*i.qty)+'</b><button type="button" class="ci-del" data-del="'+ix+'">Eliminar</button></div></li>'}).join(""):'<li class="empty">Tu carrito está vacío.<br><a href="#productos" class="btn-3" data-close>Ver productos</a></li>';
+ var t=total(),ship=t>=80000||!t?0:4990;
+ cd.innerHTML='<div class="sd-head"><h2>Tu carrito</h2><button class="shop-close" type="button" aria-label="Cerrar">×</button></div><ul class="ci-list">'+rows+'</ul>'+(cart.length?'<div class="sd-foot"><div class="row"><span>Subtotal</span><b>'+money(t)+'</b></div><div class="row"><span>Envío</span><b>'+(ship?money(ship):"Gratis")+'</b></div><div class="row tot"><span>Total</span><b>'+money(t+ship)+'</b></div><button type="button" class="btn-2 go-pay">Ir a pagar</button></div>':"");
+ $$("[data-d]",cd).forEach(function(b){b.onclick=function(){var i=cart[+b.dataset.ix];i.qty=Math.max(1,Math.min(9,i.qty+ +b.dataset.d));save();badge();renderCart()}});
+ $$("[data-del]",cd).forEach(function(b){b.onclick=function(){cart.splice(+b.dataset.del,1);save();badge();renderCart()}});
+ var g=$(".go-pay",cd);g&&(g.onclick=checkout);var c=$("[data-close]",cd);c&&(c.onclick=closeAll);
+}
+function checkout(){
+ var t=total(),ship=t>=80000?0:4990,tt=t+ship;
+ co.innerHTML='<button class="shop-close" type="button" aria-label="Cerrar">×</button><div class="co-grid"><form id="payForm" novalidate><h2>Pago</h2><p class="demo-note"><b>Modo demostración.</b> No se realiza ningún cobro y no se guardan datos. Usa la tarjeta de prueba <code>4242 4242 4242 4242</code>, cualquier fecha futura y CVC <code>123</code>.</p><h3>Contacto y envío</h3><label>Nombre completo<input name="name" autocomplete="name" required></label><label>Correo<input name="email" type="email" autocomplete="email" required></label><label>Dirección de envío<input name="addr" autocomplete="street-address" required></label><h3>Tarjeta</h3><label>Número de tarjeta<input name="card" inputmode="numeric" autocomplete="cc-number" placeholder="4242 4242 4242 4242" maxlength="19" required></label><div class="two"><label>Vencimiento<input name="exp" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA" maxlength="5" required></label><label>CVC<input name="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123" maxlength="4" required></label></div><p class="pm-error" id="payErr" hidden></p><button type="submit" class="btn-2 pay-btn">Pagar '+money(tt)+'</button></form><aside class="co-sum"><h3>Resumen</h3><ul>'+cart.map(function(i){var p=PRODUCTS[i.id];return "<li><span>"+i.qty+" × "+esc(p.name)+" <small>("+i.size+")</small></span><b>"+money(p.price*i.qty)+"</b></li>"}).join("")+'</ul><div class="row"><span>Envío</span><b>'+(ship?money(ship):"Gratis")+'</b></div><div class="row tot"><span>Total</span><b>'+money(tt)+'</b></div></aside></div>';
+ openOnly(co);
+ var f=$("#payForm",co),card=f.card,exp=f.exp;
+ card.oninput=function(){card.value=card.value.replace(/\D/g,"").slice(0,16).replace(/(.{4})/g,"$1 ").trim()};
+ exp.oninput=function(){var v=exp.value.replace(/\D/g,"").slice(0,4);exp.value=v.length>2?v.slice(0,2)+"/"+v.slice(2):v};
+ f.onsubmit=function(e){e.preventDefault();var err=$("#payErr",co),m=null;
+  if(!f.name.value.trim()||!/^\S+@\S+\.\S+$/.test(f.email.value)||!f.addr.value.trim())m="Completa tu nombre, un correo válido y la dirección.";
+  else if(card.value.replace(/\s/g,"").length!==16)m="El número de tarjeta debe tener 16 dígitos.";
+  else{var p=exp.value.split("/"),mm=+p[0],yy=+p[1],now=new Date(),cy=now.getFullYear()%100;if(!(mm>=1&&mm<=12)||p.length<2||yy<cy||(yy===cy&&mm<now.getMonth()+1))m="Revisa la fecha de vencimiento."; else if(!/^\d{3,4}$/.test(f.cvc.value))m="El CVC debe tener 3 o 4 dígitos."}
+  if(m){err.textContent=m;err.hidden=false;return}
+  err.hidden=true;var b=$(".pay-btn",co);b.disabled=true;b.innerHTML='<span class="spin"></span> Procesando…';
+  setTimeout(function(){done(f.name.value.trim().split(" ")[0],f.email.value.trim(),tt)},1600)};
+}
+function done(name,email,tt){var n="FER-"+Math.floor(100000+Math.random()*900000),items=cart.slice();
+ co.innerHTML='<button class="shop-close" type="button" aria-label="Cerrar">×</button><div class="ok"><div class="ok-i">✓</div><h2>¡Gracias por tu compra, '+esc(name)+'!</h2><p>Pedido <b>'+n+'</b> confirmado por <b>'+money(tt)+'</b>. Te enviaremos el detalle a <b>'+esc(email)+'</b>.</p><p class="demo-note">Esta es una compra simulada: no se realizó ningún cobro.</p><button type="button" class="btn-2" data-close>Seguir comprando</button></div>';
+ cart=[];save();badge();renderCart();$("[data-close]",co).onclick=closeAll}
+document.addEventListener("click",function(e){var t=e.target;
+ if(t.closest(".shop-close"))return closeAll();
+ if(t===ov)return closeAll();
+ if(t.closest(".cart-btn")){lastFocus=t.closest(".cart-btn");renderCart();return openOnly(cd)}
+ var p=t.closest("[data-product]");if(p&&!t.closest(".shop-panel"))return product(p.dataset.product)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!ov.hidden)closeAll();if((e.key==="Enter"||e.key===" ")&&e.target.classList&&e.target.classList.contains("item-card")){e.preventDefault();product(e.target.dataset.product)}});
+badge();renderCart();
+})();
+</script>
 </body></html>
